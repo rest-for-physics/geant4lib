@@ -132,6 +132,7 @@ Bool_t TRestGeant4PhysicsLists::PhysicsListExists(const TString& physicsListName
                                             "G4HadronElasticPhysicsHP",
                                             "G4IonBinaryCascadePhysics",
                                             "G4HadronPhysicsQGSP_BIC_HP",
+                                            "G4HadronPhysicsFTFP_BERT_HP",
                                             "G4NeutronTrackingCut",
                                             "G4EmExtraPhysics"};
 
